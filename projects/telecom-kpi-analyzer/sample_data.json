@@ -1,0 +1,23 @@
+﻿[
+  {
+    "site_id": "ADD-001",
+    "region": "Addis Ababa",
+    "availability": 99.72,
+    "throughput_mbps": 86.4,
+    "drop_rate": 0.28
+  },
+  {
+    "site_id": "BHR-014",
+    "region": "Bahir Dar",
+    "availability": 98.64,
+    "throughput_mbps": 42.7,
+    "drop_rate": 1.35
+  },
+  {
+    "site_id": "DRD-009",
+    "region": "Dire Dawa",
+    "availability": 97.42,
+    "throughput_mbps": 21.9,
+    "drop_rate": 2.85
+  }
+]

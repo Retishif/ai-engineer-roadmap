@@ -1,19 +1,48 @@
-# Telecom KPI Analyzer
+﻿# Telecom KPI Analyzer
 
-## Purpose
+A small Python CLI project that reads telecom KPI data from JSON and prints a health report for each site.
 
-Analyze telecom KPI data and generate practical insights for network performance monitoring.
+## What It Checks
 
-## Planned Features
+- Availability
+- Throughput
+- Drop rate
 
-- Import KPI data from CSV or sample datasets.
-- Detect anomalies and trends.
-- Summarize findings in plain language.
-- Produce charts and reports.
+## Project Structure
 
-## Likely Files
+```text
+telecom-kpi-analyzer/
+├── main.py
+├── sample_data.json
+└── README.md
+```
 
-- `data/` - sample input files.
-- `src/` - analysis code.
-- `notebooks/` - exploratory work.
-- `tests/` - validation tests.
+## How to Run
+
+From this folder:
+
+```powershell
+python main.py
+```
+
+## Example Output
+
+```text
+Telecom KPI Health Report
+==========================
+
+Site: ADD-001 - Addis Ababa
+Status: HEALTHY
+Availability: 99.72%
+Throughput: 86.4 Mbps
+Drop Rate: 0.28%
+Finding: no major KPI issues
+```
+
+## Next Improvements
+
+- Read KPI data from CSV.
+- Save the report to a text file.
+- Add command-line arguments.
+- Add unit tests for threshold logic.
+- Add AI-generated recommendations for unhealthy sites.
