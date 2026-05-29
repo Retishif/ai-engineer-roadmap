@@ -1,4 +1,4 @@
-﻿# Month 01: Python for AI Engineers
+# Month 01: Python for AI Engineers
 
 ## Goal
 
